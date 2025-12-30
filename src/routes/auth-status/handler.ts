@@ -1,6 +1,6 @@
-import { getDeviceCode } from "~/services/github/get-device-code"
-import { state } from "~/lib/state"
 import { HTTPError } from "~/lib/error"
+import { state } from "~/lib/state"
+import { getDeviceCode } from "~/services/github/get-device-code"
 
 export interface AuthStatusResponse {
   isAuthenticated: boolean
